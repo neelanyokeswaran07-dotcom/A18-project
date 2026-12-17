@@ -1,0 +1,376 @@
+                              Uki Assignment Cover Sheet
+
+  Course                           AI-Enabled Full Stack Development
+
+  Assignment Number                2
+
+  Assignment Title                 Citra & Co. — Interactive Multi-Page Website (HTML, CSS, Tailwind CSS &
+                                   JavaScript)
+
+  Assignment Type                  Individual
+
+  Issue Date                           14/12/2026
+
+  Hand-in Date                         18/12/2026   Time: 01:00 PM
+
+  Submission                       Host your website on GitHub Pages and submit both links — (1) the live GitHub
+                                   Pages URL and (2) the public GitHub repository URL.
+
+
+
+   Uki is not responsible if an assignment is lost/corrupted/not uploaded. To cover this eventuality you are advised
+   to have a backup OR to ensure you have the means of re-creating it.
+
+
+
+ 1. Procedure for submitting Work:
+    Online Submission — share your GitHub Pages link and GitHub repository link before the deadline. The
+    repository must be public and all three hosted pages must open without errors (check the browser console).
+
+ 2. Penalties for Late Hand In:
+    If students submit coursework late but within 24 hours (or one working day) of the specified deadline, the
+    work will be marked and will then have 10 of the overall available marks deducted, to a minimum of the
+    pass mark. (40%)
+    If students submit coursework more than 24 hours (or one working day) after the specified deadline, they
+    will be given a mark of zero for the work in question.
+
+ 3. Exceptional Factors Affecting your Performance:
+    Students should submit written evidence to the Uki Administration of exceptional circumstances, which they
+    consider to have caused them to submit assessments late and for which they do not wish to attract any
+    penalty. These have to be handed over within four working days of the hand-in-date.
+
+ 4. Assessment Criteria:
+    As indicated in the coursework.
+
+
+
+
+© 2026 Uki, A Technology School By Yarl IT Hub                                                              Page 1 of 12
+ASSIGNMENT 2                                                                                   Part 1 — Description
+
+
+
+
+Assignment 2
+In Assignment 1 you built the Citra & Co. single page using HTML5 and CSS3 only. For this assignment
+you will turn it into a three-page interactive website using HTML5, CSS3, Tailwind CSS and JavaScript,
+based on the screenshots given in this document.
+
+Your website could have varied or advanced design, but the important features shown in each screenshot
+must be fulfilled. The aim is to check your understanding of Tailwind utility classes and responsive
+design, and of core JavaScript: DOM selection and manipulation, events, arrays & objects, rendering
+HTML from data, form validation and localStorage.
+
+
+Pages you must submit
+
+  index.html                       Home — the Assignment 1 page rebuilt with Tailwind CSS and made
+                                   interactive with JavaScript (Screenshots 1 – 9).
+
+  shop.html                        Shop — a product catalogue generated from JavaScript data, with filters,
+                                   search, sort, wishlist and a quick-view pop-up (Screenshots 10 – 12).
+
+  studio.html                      Studio & Bookings — live opening hours, a validated booking form with
+                                   saved bookings, and an FAQ accordion (Screenshots 13 – 16).
+
+
+All three pages share the same header, shopping bag drawer and footer (Screenshots 17 – 18).
+
+
+Rules
+    Use only HTML5, CSS3, Tailwind CSS (Play CDN or Tailwind CLI) and plain (vanilla) JavaScript.
+    Not allowed: any other JavaScript library or framework (jQuery, React, Vue, Alpine.js, etc.), any other
+    CSS framework or UI kit (Bootstrap, DaisyUI, Flowbite, etc.), and ready-made slider / modal / validation
+    plugins.
+    Keep JavaScript in external .js files (e.g. one shared file plus one file per page). Do not use inline
+    onclick="" attributes. Custom CSS (shapes, animations) goes in an external stylesheet such as
+    style.css.
+    Share one Tailwind theme (colours citrus, mist, sand, ink and the serif / sans fonts) across all pages.
+    The Shop product cards must be generated with JavaScript from an array of product objects —
+    not hard-coded in HTML.
+    The shopping bag, wishlist and studio bookings must be saved in localStorage so they survive page
+    refresh and are shared between pages.
+    Form validation must be written in JavaScript with clear error messages under each field (do not rely
+    only on the HTML required attribute).
+    All pages must be responsive (mobile and desktop) and navigation links must work between the three
+    pages.
+    You may reuse your Assignment 1 HTML/CSS. Images may be CSS shapes, your own images or royalty-
+    free images that fit the same colour theme.
+
+© 2026 Uki, A Technology School By Yarl IT Hub                                                          Page 2 of 12
+ASSIGNMENT 2                                                                                                      Marking Criteria
+
+
+
+
+Marking Criteria
+  #       Criteria                                                                                                       Marks
+
+   1      Project setup — 3 linked pages, Tailwind with a shared theme, external CSS and JS files All pages                6
+
+   2      Home page rebuilt with Tailwind CSS — layout matches the Assignment 1 sections Screenshots 1 – 9                 8
+
+   3      Shared header — active page link, mobile menu open / close, bag counter Screenshots 1, 18                        6
+
+   4      Shopping bag drawer — add, change quantity, remove, subtotal, free-shipping progress bar,                        14
+          checkout, saved in localStorage and shared across pages Screenshot 17
+
+   5      Home page interactions — finish picker, animated counters, testimonial slider with autoplay,                     12
+          collections slider, fresh-picks switcher, colour swatches, “read more” toggle Screenshots 2 – 7
+
+   6      Newsletter form validation — invalid email message, success message, duplicate check Screenshot 8                4
+
+   7      Shop product grid — cards rendered from a JavaScript array of objects Screenshot 11                              8
+
+   8      Shop filtering — category buttons, live search, sort, max-price slider, wishlist, result count, empty            10
+          state Screenshot 10
+
+   9      Quick-view pop-up — product details, quantity selector, close with ×, backdrop and Esc, open from                6
+          a URL (?product=) Screenshot 12
+
+  10      Studio page — live “Open now / Closed” status, today highlighted, experience cards pre-fill the                  6
+          form Screenshots 13, 14
+
+  11      Booking form — JavaScript validation rules, live total, saved bookings list with cancel Screenshot 15            10
+
+  12      FAQ accordion — one open at a time, “Open all / Close all” button Screenshot 16                                  4
+
+  13      Clean code — semantic HTML, meaningful names, comments, proper indentation, no console errors                    3
+
+  14      Hosted on GitHub Pages (working link to all 3 pages) + public GitHub repository                                  3
+
+          Total                                                                                                           100
+
+
+
+   Any section built with a library or framework that is not allowed (see Rules) will receive zero marks for that
+   section.
+
+
+
+
+© 2026 Uki, A Technology School By Yarl IT Hub                                                                         Page 3 of 12
+ASSIGNMENT 2                                                                             Full Page Reference
+
+
+
+
+Full Page Reference — Home (index.html)
+The complete pages are shown for overall layout. Each section is shown individually on the following
+pages.
+
+
+
+
+© 2026 Uki, A Technology School By Yarl IT Hub                                                   Page 4 of 12
+ASSIGNMENT 2                                                   Full Page Reference
+
+
+
+
+Full Page Reference — Shop & Studio
+
+
+
+
+                                                 STUDIO.HTML
+
+
+
+
+                          SHOP.HTML
+
+
+
+
+© 2026 Uki, A Technology School By Yarl IT Hub                         Page 5 of 12
+ASSIGNMENT 2                                                                                       Home Page — index.html
+
+
+
+
+Screenshot 1 — Header, Navigation & Page Title
+    Logo block, navigation links to all three pages (current page shown in orange), “Book a visit” link and rounded Bag (n)
+    button showing the live item count.
+    On small screens the links collapse into a ☰ menu button (see Screenshot 18).
+
+
+
+
+Screenshot 2 — Hero / Signature Collection                       JS
+
+    Greeting line changes with the time of day (Good morning / afternoon / evening).
+    Clicking a colour dot selects a finish: the ring moves, the label changes and the peach vases change colour.
+
+
+
+
+Screenshot 3 — Stats & Testimonial Slider                   JS
+
+    Numbers count up from 0 when they scroll into view.
+    Testimonials change with the arrows or dots, auto-play every few seconds and pause on mouse hover.
+
+
+
+
+© 2026 Uki, A Technology School By Yarl IT Hub                                                                     Page 6 of 12
+ASSIGNMENT 2                                                                                        Home Page — index.html
+
+
+
+
+Screenshot 4 — Collections (Small Rituals / Fresh Picks)                        JS
+
+    The dots switch between three collections (Small Rituals, Quiet Botanicals, Glow & Scent); each card links to the Shop
+    with that category filtered.
+    The Fresh Picks arrows cycle through orange varieties, changing the name, size and colour of the orange.
+
+
+
+
+Screenshot 5 — Crafted Slowly & Feature Cards
+    Heading and paragraph on the left; three bordered feature cards on the right (first card highlighted) that lift on hover.
+    Sections fade in as they scroll into view.
+
+
+
+
+Screenshot 6 — Shop / Studio Pick Product Card                        JS
+
+    Clicking a swatch changes the vase colour and the “Finish” label. Add — $48 and + Add the bowl add the products to
+    the bag.
+    Details opens shop.html?product=amber-bud-vase with the quick-view pop-up already open.
+
+
+
+
+© 2026 Uki, A Technology School By Yarl IT Hub                                                                      Page 7 of 12
+ASSIGNMENT 2                                                                                         Home Page — index.html
+
+
+
+
+Screenshot 7 — Journal & Shop the Look                      JS
+
+    “Read the journal” shows two extra tips, changes to “Show less” and updates the reading time.
+    “Add set to bag” adds the Morning Set to the bag.
+
+
+
+
+Screenshot 8 — Visit Our Studio & Newsletter Form                          JS
+
+    “Book a Visit” links to the booking form on studio.html.
+    The email is checked with JavaScript: an error message and shake for an invalid email, a welcome message for a valid
+    one, and “already on the list” if the same email is entered again (emails are saved in localStorage).
+
+
+
+
+Screenshot 9 — Footer
+    Copyright text with the current year inserted by JavaScript on the left; page and social links on the right; top border.
+
+
+
+
+© 2026 Uki, A Technology School By Yarl IT Hub                                                                       Page 8 of 12
+ASSIGNMENT 2                                                                                         Shop Page — shop.html
+
+
+
+
+Screenshot 10 — Shop Hero & Filter Toolbar                      JS
+
+    Category buttons with item counts, live search (matching text highlighted), sort menu (featured, price, rating, name) and
+    a max-price slider.
+    “Wishlist only” checkbox and an “x of 12 pieces” result count. Filters can be combined; an empty state with a “Clear
+    filters” button appears when nothing matches. shop.html?cat=vases opens with that category selected.
+
+
+
+
+Screenshot 11 — Product Grid                     JS
+
+    12 product cards built from a JavaScript array (name, price, category, rating, badge, description…). Each card has a
+    badge, a ♡ wishlist toggle, a View button (quick view) and an Add button.
+
+
+
+
+© 2026 Uki, A Technology School By Yarl IT Hub                                                                     Page 9 of 12
+ASSIGNMENT 2                                                                                              Shop & Studio Pages
+
+
+
+
+Screenshot 12 — Quick-View Pop-up                    JS
+
+    Shows the product picture, category, rating, price, description, size and material. The − / + buttons change the quantity
+    and the button total.
+    Closes with ×, by clicking the dark backdrop or by pressing Esc. The ♡ button toggles the wishlist.
+
+
+
+
+Screenshot 13 — Studio Hero & Opening Hours                         JS
+
+    The hours list highlights today. The badge shows Open now (green, with “closes at…” or “closing soon”) or Closed with
+    the next opening time, calculated from the current day and time (open Thu – Sun, 10am – 6pm).
+
+
+
+
+© 2026 Uki, A Technology School By Yarl IT Hub                                                                    Page 10 of 12
+ASSIGNMENT 2                                                                                       Studio Page — studio.html
+
+
+
+
+Screenshot 14 — Experience Cards                   JS
+
+    Clicking a card selects that experience in the booking form, sets 2 guests for “Pottery for two” and scrolls smoothly to
+    the form.
+
+
+
+
+Screenshot 15 — Booking Form & Your Bookings                           JS
+
+    Validation: name (letters, 2+ characters), email format, optional phone (9 – 15 digits), experience required, 1 – 6 guests
+    (exactly 2 for pottery), date not in the past and only Thu – Sun, time required, no two bookings on the same day.
+    Errors appear under each field with a red border. The total updates live. Valid bookings are saved, listed on the right
+    (sorted by date) and can be cancelled. Past time slots are disabled when today is chosen; the message box has a 300-
+    character counter.
+
+
+
+
+© 2026 Uki, A Technology School By Yarl IT Hub                                                                     Page 11 of 12
+ASSIGNMENT 2                                                                                  Studio Page & Shared Features
+
+
+
+
+Screenshot 16 — FAQ Accordion                    JS
+
+    Clicking a question opens its answer and closes the others; the + icon turns into ×. “Open all / Close all” toggles every
+    answer.
+
+
+
+
+Screenshot 17 — Shopping Bag Drawer                              Screenshot 18 — Mobile Menu                    JS
+
+  JS                                                                  Below the large breakpoint the ☰ button opens and
+    Slides in from the right on every page. Change                    closes the menu (☰ ↔ ×). A back-to-top button
+    quantity, remove items, live subtotal and a “free                 appears after scrolling.
+    shipping over $80” progress bar.
+    Checkout empties the bag and shows an order number.
+    Closes with ×, the backdrop or Esc. Toast messages
+    confirm each action.
+
+
+
+
+© 2026 Uki, A Technology School By Yarl IT Hub                                                                       Page 12 of 12
+

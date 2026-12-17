@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LANIN | Home & Lifestyle</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        citrus: "#E99A43",
+                        mist: "#F5F5EF",
+                        sand: "#E9E2D5",
+                        ink: "#282820"
+                    },
+                    fontFamily: {
+                        serif: ["Georgia", "serif"]
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        Free shipping on orders over $80
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                ☰
+            </button>
+
+            <a href="index.html" class="logo">LANIN</a>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html" class="active">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="studio.html">Studio</a>
+            </nav>
+
+            <button class="bag-button" id="openBag">
+                Bag (<span id="bagCount">0</span>)
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">WELCOME TO LANIN</p>
+
+                <h1>
+                    Beautiful things.<br>
+                    Thoughtful living.
+                </h1>
+
+                <p>
+                    Discover carefully selected home pieces
+                    that bring warmth, comfort and beauty
+                    to your everyday life.
+                </p>
+
+                <a href="shop.html" class="primary-button">
+                    Explore Collection →
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1000"
+                    alt="Beautiful modern living room"
+                >
+
+            </div>
+
+        </section>
+
+        <!-- Collections -->
+        <section class="collections section-container">
+
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE OUR WORLD</p>
+                <h2>Shop by Collection</h2>
+            </div>
+
+            <div class="collection-grid">
+
+                <a href="shop.html?cat=vases" class="collection-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=700"
+                        alt="Decorative vase"
+                    >
+
+                    <h3>Vases & Objects</h3>
+                    <span>Explore Collection →</span>
+
+                </a>
+
+                <a href="shop.html?cat=lighting" class="collection-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=700"
+                        alt="Home lighting"
+                    >
+
+                    <h3>Lighting</h3>
+                    <span>Explore Collection →</span>
+
+                </a>
+
+                <a href="shop.html?cat=decor" class="collection-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?w=700"
+                        alt="Home decoration"
+                    >
+
+                    <h3>Home Decor</h3>
+                    <span>Explore Collection →</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Featured Products -->
+        <section class="featured section-container">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">CURATED FOR YOU</p>
+
+                <h2>Our Fresh Picks</h2>
+
+                <p>
+                    Thoughtful pieces to make your space special.
+                </p>
+
+            </div>
+
+            <div class="product-grid" id="featuredProducts">
+                <!-- Products will be added using JavaScript -->
+            </div>
+
+            <div class="center-button">
+
+                <a href="shop.html" class="secondary-button">
+                    View All Products →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Studio Promotion -->
+        <section class="studio-promo">
+
+            <div>
+
+                <p class="eyebrow">CREATE SOMETHING SPECIAL</p>
+
+                <h2>Make memories at our studio.</h2>
+
+                <p>
+                    Join our creative experiences and
+                    discover the joy of making something
+                    with your own hands.
+                </p>
+
+                <a href="studio.html" class="primary-button">
+                    Discover Our Studio →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter section-container">
+
+            <p class="eyebrow">STAY INSPIRED</p>
+
+            <h2>Join our little world.</h2>
+
+            <p>
+                Get updates about new collections,
+                creative ideas and special offers.
+            </p>
+
+            <form id="newsletterForm" class="newsletter-form">
+
+                <input
+                    type="email"
+                    id="newsletterEmail"
+                    placeholder="Enter your email address"
+                    required
+                >
+
+                <button type="submit">
+                    Subscribe
+                </button>
+
+            </form>
+
+            <p id="newsletterMessage" class="form-message"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div>
+
+                <h2>LANIN</h2>
+
+                <p>Beautiful things for thoughtful living.</p>
+
+            </div>
+
+            <div>
+
+                <h3>Explore</h3>
+
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="studio.html">Studio</a>
+
+            </div>
+
+            <div>
+
+                <h3>Contact</h3>
+
+                <p>hello@lanin.com</p>
+                <p>Follow our journey online.</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="currentYear"></span>
+                LANIN. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- Shopping Bag Drawer -->
+    <div class="bag-overlay" id="bagOverlay"></div>
+
+    <aside class="bag-drawer" id="bagDrawer">
+
+        <div class="bag-header">
+
+            <h2>Your Shopping Bag</h2>
+
+            <button id="closeBag" aria-label="Close bag">
+                ×
+            </button>
+
+        </div>
+
+        <div id="bagItems" class="bag-items">
+            <p>Your bag is empty.</p>
+        </div>
+
+        <div class="bag-footer">
+
+            <p>
+                Subtotal:
+                <strong id="bagSubtotal">$0.00</strong>
+            </p>
+
+            <p id="shippingMessage">
+                Add products to your bag.
+            </p>
+
+            <button id="checkoutButton">
+                Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- Toast Message -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Back to Top -->
+    <button
+        id="backToTop"
+        class="back-to-top"
+        aria-label="Back to top"
+    >
+        ↑
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

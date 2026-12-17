@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LANIN | Shop</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        Free shipping on orders over $80
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                ☰
+            </button>
+
+            <a href="index.html" class="logo">LANIN</a>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="studio.html">Studio</a>
+            </nav>
+
+            <button class="bag-button" id="openBag">
+                Bag (<span id="bagCount">0</span>)
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- Shop Heading -->
+    <main class="section-container">
+
+        <section class="section-heading">
+            <p class="eyebrow">THE LANIN COLLECTION</p>
+            <h1>Discover Our Products</h1>
+            <p>Thoughtfully selected pieces for your beautiful home.</p>
+        </section>
+
+        <!-- Search and Filters -->
+        <section class="shop-controls">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search products..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="vases">Vases</option>
+                <option value="lighting">Lighting</option>
+                <option value="decor">Home Decor</option>
+            </select>
+
+            <select id="sortFilter">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+                <option value="name">Name: A to Z</option>
+            </select>
+
+        </section>
+
+        <!-- Price Filter -->
+        <section class="price-filter">
+            <label for="priceRange">
+                Maximum Price: $<span id="priceValue">200</span>
+            </label>
+
+            <input
+                type="range"
+                id="priceRange"
+                min="10"
+                max="200"
+                value="200"
+            >
+        </section>
+
+        <!-- Wishlist Filter -->
+        <div class="wishlist-filter">
+            <label>
+                <input type="checkbox" id="wishlistOnly">
+                Show wishlist only
+            </label>
+        </div>
+
+        <!-- Result Count -->
+        <p id="resultCount" class="result-count"></p>
+
+        <!-- Product Grid -->
+        <section class="product-grid shop-grid" id="productGrid">
+            <!-- JavaScript generates products here -->
+        </section>
+
+        <!-- Empty State -->
+        <div id="emptyMessage" class="empty-message">
+            No products found.
+        </div>
+
+        <button id="clearFilters" class="secondary-button">
+            Clear Filters
+        </button>
+
+    </main>
+
+    <!-- Shopping Bag -->
+    <div class="bag-overlay" id="bagOverlay"></div>
+
+    <aside class="bag-drawer" id="bagDrawer">
+
+        <div class="bag-header">
+            <h2>Your Shopping Bag</h2>
+            <button id="closeBag">×</button>
+        </div>
+
+        <div id="bagItems" class="bag-items">
+            <p>Your bag is empty.</p>
+        </div>
+
+        <div class="bag-footer">
+            <p>Subtotal: <strong id="bagSubtotal">$0.00</strong></p>
+            <p id="shippingMessage">Add products to your bag.</p>
+            <button id="checkoutButton">Checkout</button>
+        </div>
+
+    </aside>
+
+    <!-- Quick View -->
+    <div class="quick-view-overlay" id="quickViewOverlay">
+
+        <div class="quick-view" id="quickView">
+
+            <button id="closeQuickView" class="quick-close">×</button>
+
+            <div id="quickViewContent"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div>
+                <h2>LANIN</h2>
+                <p>Beautiful things for thoughtful living.</p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="studio.html">Studio</a>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>hello@lanin.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> LANIN. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/shop.js"></script>
+
+</body>
+</html>
+
+
